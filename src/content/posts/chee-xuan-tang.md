@@ -9,11 +9,13 @@ image: "/wp-content/uploads/2022/03/Chee-Xuan-TANG-Marketer-Asia-1.png"
 imageAlt: ""
 imageWidth: 1200
 imageHeight: 630
-seoTitle: "​​Building a Product Marketing Team in Asia-Pacific"
+seoTitle: "Building a Product Marketing Team in Asia-Pacific"
 description: "Chee-Xuan TANG is the Head of Product Marketing, APAC at Wise - a global technology company that’s building the best way to move money around the world at the real exchange rate, without hidden charges. In this interview, we discuss the role of product marketing at Wise, how the teams are structured and the importance of having regional product marketing managers."
-ogTitle: "​​Building a Product Marketing Team in Asia-Pacific"
+ogTitle: "Building a Product Marketing Team in Asia-Pacific"
 ogDescription: "Chee-Xuan TANG is the Head of Product Marketing, APAC at Wise - a global technology company that’s building the best way to move money around the world at the real exchange rate, without hidden charges. In this interview, we discuss the role of product marketing at Wise, how the teams are structured and the importance of having regional product marketing managers."
 ogImage: "/wp-content/uploads/2022/03/Chee-Xuan-TANG-Marketer-Asia-2.png"
+readingTime: "8 minutes"
+toc: [{"id":"The_career_path_that_led_to_her_role_at_Wise","label":"The career path that led to her role at Wise"},{"id":"Her_product_marketing_journey_at_Wise_in_APAC","label":"Her product marketing journey at Wise in APAC"},{"id":"The_responsibilities_of_Wises_product_marketing_team","label":"The responsibilities of Wise’s product marketing team"},{"id":"Where_the_product_marketing_function_sits_at_Wise","label":"Where the product marketing function sits at Wise"},{"id":"The_importance_of_having_regional_product_marketing_managers","label":"The importance of having regional product marketing managers"},{"id":"The_talent_landscape_for_product_marketing_in_APAC","label":"The talent landscape for product marketing in APAC"}]
 ---
 
 [Chee-Xuan TANG](https://www.linkedin.com/in/cheexuantang/) is the Head of Product Marketing, APAC at [Wise](https://wise.com/) – a global technology company that’s building the best way to move money around the world at the real exchange rate, without hidden charges. In this interview, we discuss the role of product marketing at Wise, how the teams are structured and the importance of having regional product marketing managers.

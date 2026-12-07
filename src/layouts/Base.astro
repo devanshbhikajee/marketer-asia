@@ -6,6 +6,8 @@ import '@fontsource/work-sans/600.css';
 import '@fontsource/montserrat/600.css';
 import '../styles/global.css';
 import { SITE_NAME, DEFAULT_IMAGE } from '../lib/content';
+import { imageSize } from '../lib/images.mjs';
+import path from 'node:path';
 
 interface Props {
   title: string;
@@ -13,14 +15,27 @@ interface Props {
   ogTitle?: string;
   ogDescription?: string;
   image?: string;
+  imageAlt?: string;
   type?: 'website' | 'article';
   published?: Date;
   updated?: Date;
-  jsonLd?: object;
+  section?: string;
+  tags?: string[];
+  /** Extra preview labels shown by Slack, X and others, e.g. [['Time to read', '5 minutes']]. */
+  labels?: [string, string][];
+  noindex?: boolean;
+  jsonLd?: object | object[];
 }
-const { title, description, ogTitle, ogDescription, image = DEFAULT_IMAGE, type = 'website', published, updated, jsonLd } = Astro.props;
+const {
+  title, description, ogTitle, ogDescription, image = DEFAULT_IMAGE, imageAlt, type = 'website',
+  published, updated, section, tags = [], labels = [], noindex = false, jsonLd,
+} = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const imageUrl = new URL(image, Astro.site).href;
+const imageDims = imageSize(path.resolve('public', decodeURIComponent(image).replace(/^\//, '')));
+const imageType = /\.png$/i.test(image) ? 'image/png' : /\.jpe?g$/i.test(image) ? 'image/jpeg' : undefined;
+const shareDescription = ogDescription ?? description;
+const robots = noindex ? 'noindex, follow' : 'index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large';
 const GA_ID = 'G-DLBWJVZ7DT';
 ---
 
@@ -31,7 +46,7 @@ const GA_ID = 'G-DLBWJVZ7DT';
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{title}</title>
     {description && <meta name="description" content={description} />}
-    <meta name="robots" content="follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large" />
+    <meta name="robots" content={robots} />
     <link rel="canonical" href={canonical} />
     <link rel="icon" href="/wp-content/uploads/2020/06/Marketer-Asia-Logo--150x150.png" sizes="32x32" />
     <link rel="icon" href="/wp-content/uploads/2020/06/Marketer-Asia-Logo--300x300.png" sizes="192x192" />
@@ -42,16 +57,30 @@ const GA_ID = 'G-DLBWJVZ7DT';
     <meta property="og:site_name" content={SITE_NAME} />
     <meta property="og:type" content={type} />
     <meta property="og:title" content={ogTitle ?? title} />
-    {(ogDescription ?? description) && <meta property="og:description" content={ogDescription ?? description} />}
+    {shareDescription && <meta property="og:description" content={shareDescription} />}
     <meta property="og:url" content={canonical} />
+    {updated && <meta property="og:updated_time" content={updated.toISOString()} />}
     <meta property="og:image" content={imageUrl} />
+    <meta property="og:image:secure_url" content={imageUrl} />
+    {imageDims && <meta property="og:image:width" content={String(imageDims.width)} />}
+    {imageDims && <meta property="og:image:height" content={String(imageDims.height)} />}
+    <meta property="og:image:alt" content={imageAlt || (ogTitle ?? title)} />
+    {imageType && <meta property="og:image:type" content={imageType} />}
+    {tags.map((t) => <meta property="article:tag" content={t} />)}
+    {section && <meta property="article:section" content={section} />}
     {published && <meta property="article:published_time" content={published.toISOString()} />}
     {updated && <meta property="article:modified_time" content={updated.toISOString()} />}
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={ogTitle ?? title} />
-    {(ogDescription ?? description) && <meta name="twitter:description" content={ogDescription ?? description} />}
+    {shareDescription && <meta name="twitter:description" content={shareDescription} />}
     <meta name="twitter:image" content={imageUrl} />
-    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    {labels.map(([label, data], i) => (
+      <>
+        <meta name={`twitter:label${i + 1}`} content={label} />
+        <meta name={`twitter:data${i + 1}`} content={data} />
+      </>
+    ))}
+    {[jsonLd].flat().filter(Boolean).map((ld) => <script type="application/ld+json" set:html={JSON.stringify(ld)} />)}
 
     <!-- Google Analytics 4. Config lives in public/ga.js so the CSP needs no inline scripts. -->
     <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}></script>

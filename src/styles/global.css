@@ -23,7 +23,7 @@ body {
   line-height: 1.5;
 }
 
-a { color: var(--accent); }
+a { color: var(--accent); text-decoration: none; }
 img { max-width: 100%; height: auto; display: block; }
 strong, b { font-weight: 600; }
 
@@ -44,7 +44,7 @@ ul, ol { padding-left: 1.5em; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; padding: var(--pad); }
 .logo img { width: 60px; height: 60px; }
 .site-header nav ul { list-style: none; display: flex; gap: 0; margin: 0; padding: 0; }
-.site-header nav a { display: block; padding: 0 20px; line-height: 60px; text-decoration: none; font-size: 17px; }
+.site-header nav a { display: block; padding: 0 20px; line-height: 60px; text-decoration: none; font-size: 15px; font-weight: 400; }
 .site-header nav li:last-child a { padding-right: 0; }
 
 /* Home hero */
@@ -86,14 +86,28 @@ main { padding: 20px 0 0; }
 }
 
 blockquote {
-  border-left: 4px solid currentColor;
-  padding-left: 1em;
+  border-left: 5px solid rgba(0, 0, 0, 0.05);
+  padding: 20px;
   margin-left: 0;
+  margin-right: 0;
+  font-size: 1.2em;
   font-style: italic;
 }
-blockquote p:last-of-type { margin-bottom: 0.5em; }
-blockquote cite { display: block; font-size: 13px; font-style: normal; }
+blockquote > :last-child { margin-bottom: 0; }
+blockquote cite { display: block; font-style: italic; }
+blockquote.has-accent-color { color: var(--accent); }
 
+/* "In this interview:" table of contents (LuckyWP style on the WordPress site) */
+.toc { margin: 32px 0; padding: 14px 18px 18px; background: #f9f6f2; border: 1px solid var(--accent); }
+.toc-title { margin: 0 0 6px; }
+.toc-title b { font-weight: 700; }
+.toc ul { list-style: none; margin: 0; padding: 0; font-size: 90%; }
+.toc li { margin-top: 2px; }
+.toc a { text-decoration: none; }
+.entry-content h2[id] { scroll-margin-top: 20px; }
+
+.video-embed { margin: 0 0 1.5em; }
+.video-embed .video { margin-bottom: 0; }
 .video { position: relative; aspect-ratio: 16 / 9; margin-bottom: 1.5em; }
 .video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 
@@ -106,7 +120,7 @@ blockquote cite { display: block; font-size: 13px; font-style: normal; }
   h1 { font-size: 30px; }
   h2, .post-card .entry-title { font-size: 25px; }
   .header-inner { padding: 15px 20px; flex-wrap: wrap; }
-  .site-header nav a { padding: 0 10px; font-size: 16px; }
+  .site-header nav a { padding: 0 10px; }
   .page-hero { padding: 45px 20px 10px; }
   main { padding-top: 20px; }
 }

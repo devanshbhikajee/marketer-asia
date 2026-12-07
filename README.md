@@ -43,7 +43,7 @@ src/content/posts/     the 12 articles, one Markdown file each
 src/content/pages/     the About page
 src/pages/             routes: home, articles, categories, tags, RSS feed, 404
 src/layouts/           page shell, SEO and social-sharing tags
-src/styles/            the site's design (about 120 lines of CSS)
+src/styles/            the site's design (about 130 lines of CSS)
 public/wp-content/     images, kept at their original WordPress URLs
 scripts/               the one-off WordPress migration scripts
 vercel.json            redirects for retired URLs and security headers
@@ -67,12 +67,12 @@ The site was originally built on WordPress with managed hosting, a premium theme
 | Hosting | Managed WordPress, paid yearly | Vercel, free |
 | Moving parts | PHP, MySQL, 8 plugins, premium theme | Static HTML built from Markdown |
 | URLs | `/netflix-india/`, `/interviews/`, `/tag/india/`, `/feed/` | Identical, with redirects for retired pages |
-| SEO | Rank Math titles, descriptions, Open Graph tags | Carried over per page, plus sitemap and Article schema |
+| SEO | Rank Math titles, descriptions, Open Graph tags | Carried over per page (including share-image sizes and reading time), plus sitemap and Article schema |
 | Images | 31 images in 3 articles broken after Twitter deleted them | Restored from the Wayback Machine |
 
 1. **Archive:** [`scripts/archive-wordpress.py`](scripts/archive-wordpress.py) pulled every post, page, category, tag and media record from the public WordPress REST API. It also saved each page's rendered HTML, which holds the SEO tags, and all 241 image files.
-2. **Convert:** [`scripts/import-wordpress.mjs`](scripts/import-wordpress.mjs) turned the WordPress block-editor HTML into Markdown with [Turndown](https://github.com/mixmark-io/turndown). It keeps galleries, captioned figures and attributed quotes as HTML, and switches YouTube embeds to the privacy-enhanced player.
-3. **Recreate the design:** the original theme's colours, typography and layout, rebuilt from scratch.
+2. **Convert:** [`scripts/import-wordpress.mjs`](scripts/import-wordpress.mjs) turned the WordPress block-editor HTML into Markdown with [Turndown](https://github.com/mixmark-io/turndown). It keeps galleries, captioned figures and attributed quotes as HTML, switches YouTube embeds to the privacy-enhanced player, and rebuilds each interview's table of contents with its original anchor links.
+3. **Recreate the design:** the original theme's colours, typography and layout, rebuilt from scratch and checked against the live site's computed styles. Images get responsive `srcset`s from the resized copies WordPress had already made.
 4. **Keep every URL:** images stay at their original `/wp-content/uploads/...` paths, so existing links and image-search results keep working.
 5. **Verify:** every URL in the old sitemaps resolves in the new build, no image or internal link is broken, and each article's word count matches the original.
 

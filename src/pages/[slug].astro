@@ -1,7 +1,8 @@
 ---
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
-import { allPosts, tagName, SITE_NAME } from '../lib/content';
+import { allPosts, tagName, categories, SITE_NAME, AUTHOR } from '../lib/content';
+import { responsiveAttrs } from '../lib/images.mjs';
 
 export async function getStaticPaths() {
   const posts = await allPosts();
@@ -12,6 +13,9 @@ const { post } = Astro.props;
 const { Content } = await render(post);
 const d = post.data;
 const url = new URL(`/${post.id}/`, Astro.site).href;
+const section = categories.find((c) => c.slug === d.category)?.name;
+const alt = d.imageAlt || d.title;
+const img = responsiveAttrs(d.image);
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Article',
@@ -20,7 +24,9 @@ const jsonLd = {
   image: new URL(d.image, Astro.site).href,
   datePublished: d.date.toISOString(),
   dateModified: d.updated.toISOString(),
-  author: { '@type': 'Person', name: 'Devansh Bhikajee' },
+  articleSection: section,
+  keywords: d.tags.map(tagName).join(', '),
+  author: { '@type': 'Person', name: AUTHOR.name, url: AUTHOR.url },
   publisher: { '@type': 'Organization', name: SITE_NAME, logo: { '@type': 'ImageObject', url: new URL('/wp-content/uploads/2020/06/Marketer-Asia-Logo-.png', Astro.site).href } },
   mainEntityOfPage: url,
 };
@@ -32,15 +38,19 @@ const jsonLd = {
   ogTitle={d.ogTitle}
   ogDescription={d.ogDescription}
   image={d.ogImage ?? d.image}
+  imageAlt={alt}
   type="article"
   published={d.date}
   updated={d.updated}
+  section={section}
+  tags={d.tags.map(tagName)}
+  labels={[['Written by', AUTHOR.shortName], ...(d.readingTime ? [['Time to read', d.readingTime] as [string, string]] : [])]}
   jsonLd={jsonLd}
 >
   <article class="card single">
     <h1 class="entry-title">{d.title}</h1>
     <div class="featured-image">
-      <img src={d.image} alt={d.imageAlt} width={d.imageWidth} height={d.imageHeight} />
+      <img src={d.image} alt={alt} width={d.imageWidth} height={d.imageHeight} srcset={img.srcset} sizes="(max-width: 768px) 100vw, 670px" fetchpriority="high" />
     </div>
     <div class="entry-content">
       <Content />

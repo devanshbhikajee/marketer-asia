@@ -1,12 +1,24 @@
 ---
 import Base from '../layouts/Base.astro';
 import PostList from '../components/PostList.astro';
-import { allPosts, SITE_NAME, SITE_TAGLINE } from '../lib/content';
+import { allPosts, SITE_NAME, SITE_TAGLINE, SITE_DESCRIPTION, AUTHOR } from '../lib/content';
 
 const posts = await allPosts();
+const site = Astro.site!.href.replace(/\/$/, '');
+const jsonLd = [
+  { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: `${site}/`, description: SITE_DESCRIPTION, inLanguage: 'en' },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: SITE_NAME,
+    url: `${site}/`,
+    logo: `${site}/wp-content/uploads/2020/06/Marketer-Asia-Logo-.png`,
+    founder: { '@type': 'Person', name: AUTHOR.name, url: AUTHOR.url },
+  },
+];
 ---
 
-<Base title={`${SITE_NAME} | ${SITE_TAGLINE}`} description="Actionable insights from interviews and case studies">
+<Base title={`${SITE_NAME} | ${SITE_TAGLINE}`} description={SITE_DESCRIPTION} jsonLd={jsonLd}>
   <div class="page-hero container" slot="hero">
     <h1>{SITE_TAGLINE}</h1>
     <p>Actionable insights from interviews and case studies</p>

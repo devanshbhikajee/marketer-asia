@@ -14,6 +14,8 @@ description: "Neha Garg is the Demand Generation Manager APAC at Contentsquare �
 ogTitle: "Helping Brands in Asia Create Better Online Experiences"
 ogDescription: "Neha Garg is the Demand Generation Manager APAC at Contentsquare – a digital experience analytics platform. In this interview, we discuss how the APAC team is structured at Contentsquare, what the role of a Demand Generation Manager consists of at the company and how to navigate the nuances among buyers across the APAC region."
 ogImage: "/wp-content/uploads/2021/10/Neha-Garg-Marketer-Asia-social.png"
+readingTime: "8 minutes"
+toc: [{"id":"The_career_path_that_led_to_her_role_at_Contentsquare","label":"The career path that led to her role at Contentsquare"},{"id":"How_the_APAC_team_is_structured","label":"How the APAC team is structured"},{"id":"The_role_of_demand_generation","label":"The role of demand generation"},{"id":"Approaching_marketing_in_the_APAC_region","label":"Approaching marketing in the APAC region"},{"id":"Nuances_among_buyers_across_the_APAC_region","label":"Nuances among buyers across the APAC region"},{"id":"Whats_next_in_the_region_for_Contentsquare","label":"What’s next in the region for Contentsquare"}]
 ---
 
 [Neha Garg](https://www.linkedin.com/in/neha-garg-/) is the Demand Generation Manager APAC at [Contentsquare](https://contentsquare.com/) – a digital experience analytics platform. In this interview, we discuss how the APAC team is structured at Contentsquare, what the role of a Demand Generation Manager consists of at the company and how to navigate the nuances among buyers across the APAC region.

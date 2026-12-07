@@ -7,7 +7,17 @@ const { Content } = await render(page);
 const d = page.data;
 ---
 
-<Base title={d.seoTitle ?? d.title} description={d.description} ogTitle={d.ogTitle} ogDescription={d.ogDescription} image={d.ogImage}>
+<Base
+  title={d.seoTitle ?? d.title}
+  description={d.description}
+  ogTitle={d.ogTitle}
+  ogDescription={d.ogDescription}
+  image={d.ogImage}
+  type="article"
+  published={d.date}
+  updated={d.updated}
+  labels={d.readingTime ? [['Time to read', d.readingTime]] : []}
+>
   <article class="card single">
     <h1 class="entry-title">{d.title}</h1>
     <div class="entry-content"><Content /></div>

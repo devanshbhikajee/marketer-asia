@@ -37,13 +37,30 @@ function seoFor(slug) {
     return m ? decode(m[1]) : undefined;
   };
   const title = h.match(/<title>(.*?)<\/title>/s);
+  const zw = (s) => s?.replace(/[​‌‍﻿]/g, '').trim();
+  // Rank Math's "Time to read" label (twitter:label1/2 + data1/2).
+  let readingTime;
+  for (const n of [1, 2]) if (meta('name', `twitter:label${n}`) === 'Time to read') readingTime = meta('name', `twitter:data${n}`);
   return {
-    seoTitle: title ? decode(title[1]).trim() : undefined,
-    description: meta('name', 'description'),
-    ogTitle: meta('property', 'og:title'),
-    ogDescription: meta('property', 'og:description'),
+    seoTitle: zw(title ? decode(title[1]) : undefined),
+    description: zw(meta('name', 'description')),
+    ogTitle: zw(meta('property', 'og:title')),
+    ogDescription: zw(meta('property', 'og:description')),
     ogImage: localUrl(meta('property', 'og:image')),
+    readingTime,
   };
+}
+
+// LuckyWP table of contents: entries with WordPress's original anchor ids.
+function tocFor(slug) {
+  const file = path.join(ARCHIVE, 'html', slug, 'index.html');
+  if (!fs.existsSync(file)) return undefined;
+  const h = fs.readFileSync(file, 'utf8');
+  const start = h.indexOf('class="lwptoc ');
+  if (start < 0) return undefined;
+  const block = h.slice(start, h.indexOf('</div></div></div>', start));
+  const items = [...block.matchAll(/<a href="#([^"]+)">\s*<span class="lwptoc_item_label">([^<]*)<\/span>/g)];
+  return items.map(([, id, label]) => ({ id, label: decode(label).trim() }));
 }
 
 const twitterImages = new Set();
@@ -66,8 +83,10 @@ function cleanHtml(html) {
       // ConvertKit signup forms: the newsletter is retired.
       .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '')
       // YouTube embeds -> privacy-friendly lazy iframe in a responsive wrapper.
-      .replace(/<figure class="wp-block-embed[^"]*is-provider-youtube[^"]*">[\s\S]*?<iframe[^>]*title="([^"]*)"[^>]*src="https:\/\/www\.youtube\.com\/embed\/([\w-]+)[^"]*"[^>]*><\/iframe>[\s\S]*?<\/figure>/gi,
-        (_, title, id) => `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${title}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>`)
+      // Captions are kept.
+      .replace(/<figure class="wp-block-embed[^"]*is-provider-youtube[^"]*">[\s\S]*?<iframe[^>]*title="([^"]*)"[^>]*src="https:\/\/www\.youtube\.com\/embed\/([\w-]+)[^"]*"[^>]*><\/iframe>[\s\S]*?<\/div>\s*(<figcaption[^>]*>[\s\S]*?<\/figcaption>)?\s*<\/figure>/gi,
+        (_, title, id, caption = '') =>
+          `<figure class="video-embed"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${id}" title="${title}" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen></iframe></div>${caption.replace(/<figcaption[^>]*>/, '<figcaption>')}</figure>`)
       // Empty image blocks (no file attached) exist in the WordPress source; drop them.
       .replace(/<figure class="wp-block-image[^"]*">\s*<img(?![^>]*\ssrc=)[^>]*>\s*<\/figure>/gi, '')
       .replace(/\s(?:srcset|sizes|loading|decoding)="[^"]*"/gi, '')
@@ -94,6 +113,15 @@ td.addRule('figure', {
 td.addRule('citedQuote', {
   filter: (node) => node.nodeName === 'BLOCKQUOTE' && !!node.querySelector('cite'),
   replacement: (_, node) => `\n\n${oneLine(node)}\n\n`,
+});
+// Quotes set in the accent colour keep it, as a class: the CSP allows no inline styles.
+td.addRule('accentQuote', {
+  filter: (node) => node.nodeName === 'BLOCKQUOTE' && /color:\s*#df5b57/i.test(node.getAttribute('style') ?? ''),
+  replacement(_, node) {
+    node.removeAttribute('style');
+    node.setAttribute('class', `${node.getAttribute('class') ?? ''} has-accent-color`.trim());
+    return `\n\n${oneLine(node)}\n\n`;
+  },
 });
 td.addRule('video', {
   filter: (node) => node.nodeName === 'DIV' && node.getAttribute('class') === 'video',
@@ -131,6 +159,7 @@ for (const p of posts) {
     tags: p.tags.map((t) => tagById.get(t)?.slug).filter(Boolean),
     ...featured(p.featured_media),
     ...seoFor(p.slug),
+    toc: tocFor(p.slug),
   }, p.content.rendered);
 }
 

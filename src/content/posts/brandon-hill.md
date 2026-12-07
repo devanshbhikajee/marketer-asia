@@ -14,6 +14,8 @@ description: "Brandon Hill is founder and CEO of btrax - a design and marketing 
 ogTitle: "Helping Twitter, Square and Slack Succeed in Japan"
 ogDescription: "Brandon Hill is founder and CEO of btrax - a design and marketing agency that specialises in Japan and US market entry and growth. Based in San Francisco, he has been running the agency for more than sixteen years and has worked with clients such as Twitter, Square, Expedia and Slack. In this interview, we discuss how he started btrax, what makes software companies successful in Japan and how to market to Japanese consumers."
 ogImage: "/wp-content/uploads/2021/02/Brandon-Hill.png"
+readingTime: "9 minutes"
+toc: [{"id":"How_btrax_got_started","label":"How btrax got started"},{"id":"The_state_of_SaaS_in_Japan","label":"The state of SaaS in Japan"},{"id":"Selling_software_in_Japan","label":"Selling software in Japan"},{"id":"Marketing_to_Japanese_consumers","label":"Marketing to Japanese consumers"},{"id":"Helping_clients_succeed_in_Japan","label":"Helping clients succeed in Japan"}]
 ---
 
 *Brandon Hill is the founder and CEO of [btrax](https://btrax.com/) – a design and marketing agency that specialises in Japan and US market entry and growth. Based in San Francisco, he has been running the agency for more than sixteen years and has worked with clients such as Twitter, Square, Expedia and Slack. In this interview, we discuss how he started btrax, what makes software companies successful in Japan and how to market to Japanese consumers.*
@@ -28,7 +30,7 @@ We started doing that and got drawn into the startup community in San Francisco.
 
 With time, we started to provide ‘Lean Startup’ process development services to Japanese companies. This was in addition to providing localisation services to US companies such as Slack and Twitter to expand or grow their business in the Japanese market. These remain the two main types of services that we provide today.
 
-<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-YHc3OT8Dp8" title="btrax | Draw My Life (15th Anniversary)" allow="encrypted-media; picture-in-picture" allowfullscreen=""></iframe></div>
+<figure class="video-embed"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/-YHc3OT8Dp8" title="btrax | Draw My Life (15th Anniversary)" allow="encrypted-media; picture-in-picture" allowfullscreen=""></iframe></div></figure>
 
 ## The state of SaaS in Japan
 

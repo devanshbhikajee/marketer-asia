@@ -7,6 +7,7 @@ description: "Marketer Asia is a digital publication aimed at developing a marke
 ogTitle: "About"
 ogDescription: "Marketer Asia is a digital publication aimed at developing a marketing playbook for Asia."
 ogImage: "/wp-content/uploads/2020/10/Featured-Image-Marketer-Asia-.png"
+readingTime: "Less than a minute"
 ---
 
 *Marketer Asia* is a digital publication aimed at developing a marketing playbook for Asia.

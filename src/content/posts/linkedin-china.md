@@ -14,6 +14,7 @@ description: "LinkedIn officially launched in China into 2014 after successful e
 ogTitle: "The Complicated Expansion of LinkedIn Into China"
 ogDescription: "LinkedIn officially launched in China into 2014 after successful expansions in other international markets. They gave autonomy to the local team, found the right local partners and localised their product and promotions. Yet, that wasn't enough to win in a unique and competitive market such as China."
 ogImage: "/wp-content/uploads/2021/08/LinkedIn-China-Social-Thumbnail.png"
+readingTime: "8 minutes"
 ---
 
 LinkedIn is a professional network used by 774 million people worldwide. Launched in the US in 2003, it has since successfully expanded to new countries despite the initial skepticism in some of the markets. But China was different.

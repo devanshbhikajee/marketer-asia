@@ -14,6 +14,7 @@ description: "A case study about Notion's first global extension to South Korea 
 ogTitle: "The Story Behind Notion’s Korean Launch"
 ogDescription: "A case study about Notion's first global extension to South Korea and the complex translation undertaking that was required in order to expand to this new market."
 ogImage: "/wp-content/uploads/2020/10/How-Notion-Launched-in-South-Korea.png"
+readingTime: "3 minutes"
 ---
 
 *[Notion](https://www.notion.so/) is a workspace and productivity platform that rapidly developed a dedicated user base. Launched in 2015, they announced their first international expansion to South Korea in August 2020. While it may not sound like an obvious choice at first, it was only a natural expansion for the company.* *This case study dives into the complex translation undertaking that was required in order to expand to this new market.*

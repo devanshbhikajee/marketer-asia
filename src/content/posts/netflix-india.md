@@ -14,6 +14,7 @@ description: "This case study dives into the strategy of localisation Netflix ad
 ogTitle: "Netflix’s Simple But Effective Marketing Strategy in India"
 ogDescription: "This case study dives into the strategy of localisation Netflix adopted in order to grow in India, from the content they produce to the way they market it to the local population."
 ogImage: "/wp-content/uploads/2021/12/How-Netflix-Plans-to-Grow-in-India-By-Becoming-More-Local.png"
+readingTime: "5 minutes"
 ---
 
 *The streaming platform [Netflix](https://www.netflix.com/) entered the Indian market in 2016 with high ambitions. Their aim is to have 100 million subscribers in the country. This case study dives into the strategy of localisation they adopted to achieve their goal, from the content they produce to the way they market it to the local population.*

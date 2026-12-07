@@ -14,6 +14,8 @@ description: "Jon Russell is the Southeast Asia editor at The Ken. In this inter
 ogTitle: "Covering the Tech Ecosystem in Southeast Asia"
 ogDescription: "Jon Russell is the Southeast Asia editor at The Ken. In this interview, we discuss how he got started covering tech in his adopted home of Southeast Asia, why he joined The Ken to launch their Southeast Asia edition, how the region’s tech ecosystem has evolved over the years (and where it’s heading) and what makes Southeast Asia an attractive market for companies worldwide."
 ogImage: "/wp-content/uploads/2021/06/Jon-Russell-Marketer-Asia-Social.png"
+readingTime: "10 minutes"
+toc: [{"id":"Getting_started_covering_tech_in_Asia","label":"Getting started covering tech in Asia"},{"id":"The_ethos_of_The_Ken_Southeast_Asia","label":"The ethos of The Ken Southeast Asia"},{"id":"Changes_in_Southeast_Asia_over_the_last_10_years","label":"Changes in Southeast Asia over the last 10 years"},{"id":"Why_Southeast_Asia_is_an_attractive_market","label":"Why Southeast Asia is an attractive market"},{"id":"Whats_next_for_Southeast_Asias_tech_ecosystem","label":"What’s next for Southeast Asia’s tech ecosystem"}]
 ---
 
 *Jon Russell is the Southeast Asia editor at [The Ken](https://the-ken.com/sea/). In this interview, we discuss how he got started covering tech in his adopted home of Southeast Asia, why he joined The Ken to launch their Southeast Asia edition, how the region’s tech ecosystem has evolved over the years (and where it’s heading) and what makes Southeast Asia an attractive market for companies worldwide.*

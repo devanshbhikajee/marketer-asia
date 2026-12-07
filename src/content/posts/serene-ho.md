@@ -14,6 +14,8 @@ description: "Serene Ho is the Head, APAC Marketing at Mixpanel - a leading prod
 ogTitle: "Helping Software Companies Enter the APAC Market"
 ogDescription: "Serene Ho is the Head, APAC Marketing at Mixpanel - a leading product analytics software company. In this interview, we talk about her career spent helping brands enter the APAC market and the marketing playbook that she developed along the way. We also talk about her role leading marketing for Mixpanel in APAC and the changes that she’s seen in the region over the years."
 ogImage: "/wp-content/uploads/2022/01/Serene-Ho-Thumbnail.png"
+readingTime: "10 minutes"
+toc: [{"id":"The_career_path_that_led_to_her_role_at_Mixpanel","label":"The career path that led to her role at Mixpanel"},{"id":"The_playbook_for_helping_brands_enter_APAC","label":"The ‘playbook’ for helping brands enter APAC"},{"id":"The_playbook_in_action_-_a_case_study","label":"The ‘playbook’ in action — a case study"},{"id":"How_the_buyers_in_APAC_are_different","label":"How the buyers in APAC are different"},{"id":"Changes_and_trends_in_the_APAC_region","label":"Changes and trends in the APAC region"}]
 ---
 
 [Serene Ho](https://www.linkedin.com/in/sereneho99/) is the Head, APAC Marketing at [Mixpanel](https://mixpanel.com/) – a leading product analytics software company. In this interview, we talk about her experiences helping brands enter the APAC market and the marketing playbook that she developed along the way. We also talk about her role leading marketing for Mixpanel in APAC and the changes that she’s seen in the region over the years.
