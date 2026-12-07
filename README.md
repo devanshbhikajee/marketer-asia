@@ -34,57 +34,11 @@ Marketer Asia set out to document that playbook as it was being written. It has 
 | [Developing Tech Talent in Asia-Pacific](https://marketerasia.com/sima-saadat/) | Sima Saadat, Head of Marketing APAC, General Assembly |
 | [Building a Product Marketing Team in Asia-Pacific](https://marketerasia.com/chee-xuan-tang/) | Chee-Xuan Tang, Head of Product Marketing APAC, Wise |
 
-## About this repository
-
-This repository is the complete website: every article as a Markdown file, built into a static site with [Astro](https://astro.build) and hosted on [Vercel](https://vercel.com).
-
-```
-src/content/posts/     the 12 articles, one Markdown file each
-src/content/pages/     the About page
-src/pages/             routes: home, articles, categories, tags, RSS feed, 404
-src/layouts/           page shell, SEO and social-sharing tags
-src/styles/            the site's design (about 130 lines of CSS)
-public/wp-content/     images, kept at their original WordPress URLs
-scripts/               the one-off WordPress migration scripts
-vercel.json            redirects for retired URLs and security headers
-```
-
-Run it locally:
-
-```bash
-npm install
-npm run dev      # http://localhost:4321
-npm run build    # static output in dist/
-npm run check    # type-check
-```
-
-## How it moved off WordPress
-
-The site was originally built on WordPress with managed hosting, a premium theme and eight plugins. Once publishing stopped it still needed a yearly hosting bill and constant updates, so it was rebuilt as a static site that costs nothing to host and has nothing to patch.
-
-| | Before | After |
-|---|---|---|
-| Hosting | Managed WordPress, paid yearly | Vercel, free |
-| Moving parts | PHP, MySQL, 8 plugins, premium theme | Static HTML built from Markdown |
-| URLs | `/netflix-india/`, `/interviews/`, `/tag/india/`, `/feed/` | Identical, with redirects for retired pages |
-| SEO | Rank Math titles, descriptions, Open Graph tags | Carried over per page (including share-image sizes and reading time), plus sitemap and Article schema |
-| Images | 31 images in 3 articles broken after Twitter deleted them | Restored from the Wayback Machine |
-
-1. **Archive:** [`scripts/archive-wordpress.py`](scripts/archive-wordpress.py) pulled every post, page, category, tag and media record from the public WordPress REST API. It also saved each page's rendered HTML, which holds the SEO tags, and all 241 image files.
-2. **Convert:** [`scripts/import-wordpress.mjs`](scripts/import-wordpress.mjs) turned the WordPress block-editor HTML into Markdown with [Turndown](https://github.com/mixmark-io/turndown). It keeps galleries, captioned figures and attributed quotes as HTML, switches YouTube embeds to the privacy-enhanced player, and rebuilds each interview's table of contents with its original anchor links.
-3. **Recreate the design:** the original theme's colours, typography and layout, rebuilt from scratch and checked against the live site's computed styles. Images get responsive `srcset`s from the resized copies WordPress had already made.
-4. **Keep every URL:** images stay at their original `/wp-content/uploads/...` paths, so existing links and image-search results keep working.
-5. **Verify:** every URL in the old sitemaps resolves in the new build, no image or internal link is broken, and each article's word count matches the original.
-
-### Security and privacy
-
-- Strict Content-Security-Policy with no inline scripts or styles, plus `X-Frame-Options`, `Referrer-Policy` and `Permissions-Policy` headers.
-- Fonts are self-hosted, so pages make no requests to Google Fonts.
-- YouTube videos use `youtube-nocookie.com`.
-- Metadata (author names, editing software tags) is stripped from every image.
-- No forms, accounts or server-side code, so there is no attack surface beyond static files.
-
 ![An article page](docs/post.png)
+
+## About this site
+
+Marketer Asia was first published on WordPress. Once publishing stopped, it was archived as a static site with the same design and URLs, and is now hosted for free on [Vercel](https://vercel.com). The articles are Markdown files in [`src/content/posts`](src/content/posts).
 
 ## Licence
 
