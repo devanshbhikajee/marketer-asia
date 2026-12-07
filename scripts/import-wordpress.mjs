@@ -179,5 +179,4 @@ fs.writeFileSync(
     2,
   ),
 );
-fs.writeFileSync(path.join(SITE, 'scripts/twitter-images.txt'), [...twitterImages].sort().join('\n') + '\n');
 console.log(`posts ${posts.length}, pages ${pages.length - 1}, twitter images ${twitterImages.size}`);
