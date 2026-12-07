@@ -1,0 +1,13 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE_NAME } from '../lib/content';
+---
+
+<Base title={`Page not found | ${SITE_NAME}`}>
+  <article class="card single">
+    <h1 class="entry-title">Page not found</h1>
+    <div class="entry-content">
+      <p>That page doesn’t exist. Browse the <a href="/interviews/">interviews</a>, the <a href="/case-studies/">case studies</a>, or go back to the <a href="/">homepage</a>.</p>
+    </div>
+  </article>
+</Base>

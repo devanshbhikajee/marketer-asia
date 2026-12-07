@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from './PostList.astro';
+import { allPosts, categories } from '../lib/content';
+
+interface Props { slug: 'interviews' | 'case-studies' }
+const { slug } = Astro.props;
+const cat = categories.find((c) => c.slug === slug)!;
+const posts = (await allPosts()).filter((p) => p.data.category === slug);
+---
+
+<Base title={cat.seoTitle ?? cat.name} description={cat.description} ogTitle={cat.ogTitle} ogDescription={cat.ogDescription} image={cat.ogImage}>
+  <header class="page-header"><h1>{cat.name}</h1></header>
+  <PostList posts={posts} />
+</Base>

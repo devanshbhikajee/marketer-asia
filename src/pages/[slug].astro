@@ -1,0 +1,56 @@
+---
+import { render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import { allPosts, tagName, SITE_NAME } from '../lib/content';
+
+export async function getStaticPaths() {
+  const posts = await allPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+
+const { post } = Astro.props;
+const { Content } = await render(post);
+const d = post.data;
+const url = new URL(`/${post.id}/`, Astro.site).href;
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: d.ogTitle ?? d.title,
+  description: d.description,
+  image: new URL(d.image, Astro.site).href,
+  datePublished: d.date.toISOString(),
+  dateModified: d.updated.toISOString(),
+  author: { '@type': 'Person', name: 'Devansh Bhikajee' },
+  publisher: { '@type': 'Organization', name: SITE_NAME, logo: { '@type': 'ImageObject', url: new URL('/wp-content/uploads/2020/06/Marketer-Asia-Logo-.png', Astro.site).href } },
+  mainEntityOfPage: url,
+};
+---
+
+<Base
+  title={d.seoTitle ?? d.title}
+  description={d.description}
+  ogTitle={d.ogTitle}
+  ogDescription={d.ogDescription}
+  image={d.ogImage ?? d.image}
+  type="article"
+  published={d.date}
+  updated={d.updated}
+  jsonLd={jsonLd}
+>
+  <article class="card single">
+    <h1 class="entry-title">{d.title}</h1>
+    <div class="featured-image">
+      <img src={d.image} alt={d.imageAlt} width={d.imageWidth} height={d.imageHeight} />
+    </div>
+    <div class="entry-content">
+      <Content />
+    </div>
+    {d.tags.length > 0 && (
+      <footer class="entry-meta">
+        {d.tags.map((t, j) => (
+          <>{j > 0 && ', '}<a href={`/tag/${t}/`} rel="tag">{tagName(t)}</a></>
+        ))}
+      </footer>
+    )}
+  </article>
+</Base>

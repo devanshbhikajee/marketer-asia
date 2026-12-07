@@ -1,0 +1,60 @@
+{
+  "categories": [
+    {
+      "slug": "case-studies",
+      "name": "Case Studies",
+      "seoTitle": "Case Studies | Marketer Asia",
+      "description": "Case studies of brands that have encountered success in Asia.",
+      "ogTitle": "Case Studies | Marketer Asia",
+      "ogDescription": "Case studies of brands that have encountered success in Asia.",
+      "ogImage": "/wp-content/uploads/2020/10/Featured-Image-Marketer-Asia-.png"
+    },
+    {
+      "slug": "interviews",
+      "name": "Interviews",
+      "seoTitle": "Interviews | Marketer Asia",
+      "description": "Interviews of marketers that have led successful brands in Asia.",
+      "ogTitle": "Interviews | Marketer Asia",
+      "ogDescription": "Interviews of marketers that have led successful brands in Asia.",
+      "ogImage": "/wp-content/uploads/2020/10/Featured-Image-Marketer-Asia-.png"
+    }
+  ],
+  "tags": [
+    {
+      "slug": "apac",
+      "name": "APAC"
+    },
+    {
+      "slug": "china",
+      "name": "China"
+    },
+    {
+      "slug": "education",
+      "name": "Education"
+    },
+    {
+      "slug": "india",
+      "name": "India"
+    },
+    {
+      "slug": "japan",
+      "name": "Japan"
+    },
+    {
+      "slug": "south-korea",
+      "name": "South Korea"
+    },
+    {
+      "slug": "southeast-asia",
+      "name": "Southeast Asia"
+    },
+    {
+      "slug": "sports",
+      "name": "Sports"
+    },
+    {
+      "slug": "tech",
+      "name": "Tech"
+    }
+  ]
+}

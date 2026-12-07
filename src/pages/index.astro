@@ -1,0 +1,15 @@
+---
+import Base from '../layouts/Base.astro';
+import PostList from '../components/PostList.astro';
+import { allPosts, SITE_NAME, SITE_TAGLINE } from '../lib/content';
+
+const posts = await allPosts();
+---
+
+<Base title={`${SITE_NAME} | ${SITE_TAGLINE}`} description="Actionable insights from interviews and case studies">
+  <div class="page-hero container" slot="hero">
+    <h1>{SITE_TAGLINE}</h1>
+    <p>Actionable insights from interviews and case studies</p>
+  </div>
+  <PostList posts={posts} />
+</Base>

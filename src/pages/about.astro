@@ -1,0 +1,15 @@
+---
+import { getEntry, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+const page = (await getEntry('pages', 'about'))!;
+const { Content } = await render(page);
+const d = page.data;
+---
+
+<Base title={d.seoTitle ?? d.title} description={d.description} ogTitle={d.ogTitle} ogDescription={d.ogDescription} image={d.ogImage}>
+  <article class="card single">
+    <h1 class="entry-title">{d.title}</h1>
+    <div class="entry-content"><Content /></div>
+  </article>
+</Base>
