@@ -1,0 +1,3 @@
+# The site is built with Astro. The scripts in scripts/ were used once to
+# move the content off WordPress, so they are left out of the language stats.
+scripts/** linguist-vendored
