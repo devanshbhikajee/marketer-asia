@@ -85,6 +85,8 @@ const GA_ID = 'G-DLBWJVZ7DT';
     <!-- Google Analytics 4. Config lives in public/ga.js so the CSP needs no inline scripts. -->
     <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}></script>
     <script is:inline src="/ga.js"></script>
+    <!-- Mobile menu toggle. Loaded in the head (not deferred) so it can mark the page as JS-enabled before first paint. -->
+    <script is:inline src="/nav.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
@@ -93,11 +95,15 @@ const GA_ID = 'G-DLBWJVZ7DT';
         <a href="/" class="logo" title={SITE_NAME} rel="home">
           <img src="/wp-content/uploads/2020/06/Marketer-Asia-Logo-.png" alt={SITE_NAME} width="60" height="60" />
         </a>
-        <nav aria-label="Primary">
+        <button class="menu-toggle" type="button" aria-controls="primary-menu" aria-expanded="false">
+          <span class="menu-toggle-icon" aria-hidden="true"><span></span></span>
+          <span class="menu-toggle-label">Menu</span>
+        </button>
+        <nav aria-label="Primary" id="primary-menu" class="primary-nav">
           <ul>
-            <li><a href="/interviews/">Interviews</a></li>
-            <li><a href="/case-studies/">Case Studies</a></li>
-            <li><a href="/about/">About</a></li>
+            <li><a href="/interviews/" aria-current={Astro.url.pathname.startsWith('/interviews/') ? 'page' : undefined}>Interviews</a></li>
+            <li><a href="/case-studies/" aria-current={Astro.url.pathname.startsWith('/case-studies/') ? 'page' : undefined}>Case Studies</a></li>
+            <li><a href="/about/" aria-current={Astro.url.pathname.startsWith('/about/') ? 'page' : undefined}>About</a></li>
           </ul>
         </nav>
       </div>
