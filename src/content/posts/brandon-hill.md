@@ -10,9 +10,9 @@ imageAlt: "Brandon Hill - Marketer Asia"
 imageWidth: 1200
 imageHeight: 630
 seoTitle: "Helping Twitter, Square and Slack Succeed in Japan"
-description: "Brandon Hill is founder and CEO of btrax - a design and marketing agency that specialises in Japan and US market entry and growth. Based in San Francisco, he has been running the agency for more than sixteen years and has worked with clients such as Twitter, Square, Expedia and Slack. In this interview, we discuss how he started btrax, what makes software companies successful in Japan and how to market to Japanese consumers."
+description: "Brandon Hill, founder and CEO of btrax, on helping Twitter, Square and Slack succeed in Japan and how to market software to Japanese consumers."
 ogTitle: "Helping Twitter, Square and Slack Succeed in Japan"
-ogDescription: "Brandon Hill is founder and CEO of btrax - a design and marketing agency that specialises in Japan and US market entry and growth. Based in San Francisco, he has been running the agency for more than sixteen years and has worked with clients such as Twitter, Square, Expedia and Slack. In this interview, we discuss how he started btrax, what makes software companies successful in Japan and how to market to Japanese consumers."
+ogDescription: "Brandon Hill, founder and CEO of btrax, on helping Twitter, Square and Slack succeed in Japan and how to market software to Japanese consumers."
 ogImage: "/wp-content/uploads/2021/02/Brandon-Hill.png"
 readingTime: "9 minutes"
 toc: [{"id":"How_btrax_got_started","label":"How btrax got started"},{"id":"The_state_of_SaaS_in_Japan","label":"The state of SaaS in Japan"},{"id":"Selling_software_in_Japan","label":"Selling software in Japan"},{"id":"Marketing_to_Japanese_consumers","label":"Marketing to Japanese consumers"},{"id":"Helping_clients_succeed_in_Japan","label":"Helping clients succeed in Japan"}]
@@ -84,6 +84,6 @@ This was the case of Twitter for example. They were already in Japan for around 
 
 Most people come to us in that second scenario. Because they have to feel that pain before they start looking for a solution.
 
-<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2021/02/CleanShot-2021-02-19-at-00.42.27@2x-1024x369.png" alt=""><figcaption>Some of the clients btrax has worked with</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2021/02/CleanShot-2021-02-19-at-00.42.27@2x-1024x369.png" alt="Logos of btrax clients including Square, Autodesk, Subaru, Swatch, Twitter, Yamaha, Panasonic, Hitachi, Slack, Expedia, Sony and Workplace from Facebook"><figcaption>Some of the clients btrax has worked with</figcaption></figure>
 
 *Thanks to Brandon for answering my questions. You can find him on [LinkedIn](https://www.linkedin.com/in/brandonkhill/). You can [reach out to btrax](https://btrax.com/contact-us/) if you are interested in the Japanese market to grow your business. Or you can read the [btrax blog](https://blog.btrax.com/) for more great content on the topics discussed.* *They also host [periodic events](https://www.eventbrite.com/o/btrax-inc-623364217).*

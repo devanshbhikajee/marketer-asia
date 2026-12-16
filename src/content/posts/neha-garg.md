@@ -6,13 +6,13 @@ excerpt: "Neha Garg is the Demand Generation Manager APAC at Contentsquare – a
 category: "interviews"
 tags: ["apac","tech"]
 image: "/wp-content/uploads/2021/10/Neha-Garg-Marketer-Asia.png"
-imageAlt: ""
+imageAlt: "Portrait of Neha Garg, Demand Generation Manager APAC at Contentsquare"
 imageWidth: 1200
 imageHeight: 630
 seoTitle: "Helping Brands in Asia Create Better Online Experiences"
-description: "Neha Garg is the Demand Generation Manager APAC at Contentsquare – a digital experience analytics platform. In this interview, we discuss how the APAC team is structured at Contentsquare, what the role of a Demand Generation Manager consists of at the company and how to navigate the nuances among buyers across the APAC region."
+description: "Neha Garg, Demand Generation Manager APAC at Contentsquare, on how the APAC team is structured and how buyers differ across Asia-Pacific markets."
 ogTitle: "Helping Brands in Asia Create Better Online Experiences"
-ogDescription: "Neha Garg is the Demand Generation Manager APAC at Contentsquare – a digital experience analytics platform. In this interview, we discuss how the APAC team is structured at Contentsquare, what the role of a Demand Generation Manager consists of at the company and how to navigate the nuances among buyers across the APAC region."
+ogDescription: "Neha Garg, Demand Generation Manager APAC at Contentsquare, on how the APAC team is structured and how buyers differ across Asia-Pacific markets."
 ogImage: "/wp-content/uploads/2021/10/Neha-Garg-Marketer-Asia-social.png"
 readingTime: "8 minutes"
 toc: [{"id":"The_career_path_that_led_to_her_role_at_Contentsquare","label":"The career path that led to her role at Contentsquare"},{"id":"How_the_APAC_team_is_structured","label":"How the APAC team is structured"},{"id":"The_role_of_demand_generation","label":"The role of demand generation"},{"id":"Approaching_marketing_in_the_APAC_region","label":"Approaching marketing in the APAC region"},{"id":"Nuances_among_buyers_across_the_APAC_region","label":"Nuances among buyers across the APAC region"},{"id":"Whats_next_in_the_region_for_Contentsquare","label":"What’s next in the region for Contentsquare"}]
@@ -32,7 +32,7 @@ After that experience in Singapore, I decided to apply for a Master’s degree i
 
 There are currently around 20 people in the APAC team across sales, marketing, customer success, etc. We are a small marketing team composed of three people working full time and two interns who help us with various activities. I work as the Demand Generation Manager in Singapore, my colleague in Sydney works as an Events Marketing Manager and finally, our manager who’s also in Singapore is the Senior Director of Marketing APAC at Contentsquare.
 
-![](/wp-content/uploads/2021/10/Contentsquare-APAC-team-1024x768.jpg)
+![Members of the Contentsquare APAC team sharing a Korean barbecue dinner](/wp-content/uploads/2021/10/Contentsquare-APAC-team-1024x768.jpg)
 
 I work quite closely with my colleague in Sydney who oversees the company’s events in the region. We each have distinct roles but there are some synergies. For example, if I’m running an activity on LinkedIn for lead generation, I might nurture the leads by inviting them to an event that my colleague is running. And at the same time, after an event, we work together on how to nurture the leads that have attended the event with relevant content.
 
@@ -49,7 +49,7 @@ In terms of the content we create, a lot of it is about showing the value that o
 
 We also tailor our content for the different teams that use our platform. We have different content for marketers, analysts, UI/UX designers, etc. Our messaging has to cater for each team according to what is most likely to resonate with them. Sometimes, when doing account-based marketing, we might even break down teams further by the different job functions and have tailored content for each of them.
 
-![](/wp-content/uploads/2021/10/Contentsquare-Roles-1024x644.png)
+![Contentsquare web page listing benefits by role for marketing, analytics, ecommerce, design and UX, operations and IT, and product teams](/wp-content/uploads/2021/10/Contentsquare-Roles-1024x644.png)
 
 ## Approaching marketing in the APAC region
 
@@ -70,7 +70,7 @@ In terms of industries, we focus our efforts on the ones that are going through 
 Within APAC itself, I’ve seen several nuances between the markets.  
 For example, small roundtable events, which include wine tastings for senior leaders, is an activity that works really well for us in Australia. They have all been conducted virtually during the pandemic. However, we had to tweak the format when trying it in Indonesia. Instead of doing something like a wine tasting, we went for chocolate making classes or coffee tasting workshops. Understanding these small nuances in cultures between countries is key. When doing these virtual events, we also realised that getting local speakers makes a huge difference when trying to get traction in a particular market.
 
-![](/wp-content/uploads/2021/10/Contentsquare-Wine-and-Cheese-768x1024.jpg)
+![Virtual wine and cheese event: a laptop on a video call next to a wine tasting kit and cheese](/wp-content/uploads/2021/10/Contentsquare-Wine-and-Cheese-768x1024.jpg)
 
 Another activity that worked well for us in Australia but was not as effective in other markets was direct mail. We started sending little gifts and people in Australia were very receptive to that. But it did not work that well in Indonesia. Again, it comes down to the differences in cultures with people being receptive to different things.
 
@@ -82,6 +82,6 @@ The APAC region is a big market for us and it’s exciting to see the team here 
 
 It is also going to be interesting to see how the recent [acquisition of Hotjar](https://contentsquare.com/blog/contentsquare-acquires-hotjar/) plays out in the next few years. Contentsquare is very much enterprise-focused given the complexity of our solution. But with the acquisition, we are able to enable businesses of all sizes to create better digital experiences, including small and medium businesses. The plan is still to operate the two products separately but we can leverage each other’s talent, expertise and understanding of different markets.
 
-![](/wp-content/uploads/2021/10/Contentsquare-Hotjar-Acquisition-1024x513.png)
+![Contentsquare and Hotjar logos with an illustration of people celebrating the acquisition](/wp-content/uploads/2021/10/Contentsquare-Hotjar-Acquisition-1024x513.png)
 
 *Thanks to Neha for answering my questions. You can find her on [LinkedIn](https://www.linkedin.com/in/neha-garg-/). You can learn more about [Contentsquare](https://contentsquare.com/) on their website.*

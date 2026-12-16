@@ -10,9 +10,9 @@ imageAlt: "Darrelle Eng - Marketer Asia"
 imageWidth: 1200
 imageHeight: 630
 seoTitle: "Promoting Women's Tennis Across Asia-Pacific"
-description: "An interview with Darrelle Eng, Director of Marketing (Asia-Pacific) at the WTA where we discuss how her team promotes women's tennis across the region, what it took to move a flagship event to China and the WTA's approach to growing the popularity of women's tennis in new markets."
+description: "Darrelle Eng, the WTA's Director of Marketing for Asia-Pacific, on promoting women's tennis across the region and moving a flagship event to China."
 ogTitle: "Promoting Women's Tennis Across Asia-Pacific"
-ogDescription: "An interview with Darrelle Eng, Director of Marketing (Asia-Pacific) at the WTA where we discuss how her team promotes women's tennis across the region, what it took to move a flagship event to China and the WTA's approach to growing the popularity of women's tennis in new markets."
+ogDescription: "Darrelle Eng, the WTA's Director of Marketing for Asia-Pacific, on promoting women's tennis across the region and moving a flagship event to China."
 ogImage: "/wp-content/uploads/2021/02/Darrelle-Eng.png"
 readingTime: "17 minutes"
 toc: [{"id":"The_career_path_that_led_to_her_role_at_the_WTA","label":"The career path that led to her role at the WTA"},{"id":"The_role_and_structure_of_the_WTA_APAC_marketing_team","label":"The role and structure of the WTA APAC marketing team"},{"id":"Moving_the_WTA_Finals_to_Shenzhen_China","label":"Moving the WTA Finals to Shenzhen, China"},{"id":"Growing_the_popularity_of_womens_tennis_in_China","label":"Growing the popularity of women’s tennis in China"},{"id":"Whats_next_in_the_region_for_the_WTA","label":"What’s next in the region for the WTA"}]

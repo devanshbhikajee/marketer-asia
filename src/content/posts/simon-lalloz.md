@@ -10,9 +10,9 @@ imageAlt: "Simon Lalloz - Marketer Asia"
 imageWidth: 1200
 imageHeight: 630
 seoTitle: "Bringing the Culture of Experimentation to Asia"
-description: "Simon Lalloz is the Marketing Manager APAC at AB Tasty - a customer experience optimisation company. In this interview, we discuss how he went from being a farmer in New Caledonia to leading the APAC marketing team at AB Tasty. We also talk about the opportunities that the French company saw in Asia and how Simon approaches marketing in such a diverse region where the culture of experimentation is still a new concept."
+description: "Simon Lalloz, Marketing Manager APAC at AB Tasty, on going from farmer in New Caledonia to leading marketing in Asia, where experimentation is still new."
 ogTitle: "Bringing the Culture of Experimentation to Asia"
-ogDescription: "Simon Lalloz is the Marketing Manager APAC at AB Tasty - a customer experience optimisation company. In this interview, we discuss how he went from being a farmer in New Caledonia to leading the APAC marketing team at AB Tasty. We also talk about the opportunities that the French company saw in Asia and how Simon approaches marketing in such a diverse region where the culture of experimentation is still a new concept."
+ogDescription: "Simon Lalloz, Marketing Manager APAC at AB Tasty, on going from farmer in New Caledonia to leading marketing in Asia, where experimentation is still new."
 ogImage: "/wp-content/uploads/2021/08/Simon-Lalloz-Marketer-Asiasocial.png"
 readingTime: "12 minutes"
 toc: [{"id":"The_career_path_that_led_to_his_role_at_AB_Tasty","label":"The career path that led to his role at AB Tasty"},{"id":"Why_and_how_AB_Tasty_expanded_to_Asia","label":"Why and how AB Tasty expanded to Asia"},{"id":"Approaching_marketing_in_the_APAC_region","label":"Approaching marketing in the APAC region"},{"id":"Effective_channels_for_reaching_customers","label":"Effective channels for reaching customers"},{"id":"How_the_APAC_marketing_team_is_structured","label":"How the APAC marketing team is structured"},{"id":"Whats_next_in_the_region_for_AB_Tasty","label":"What’s next in the region for AB Tasty"}]
@@ -24,7 +24,7 @@ toc: [{"id":"The_career_path_that_led_to_his_role_at_AB_Tasty","label":"The care
 
 I grew up in New Caledonia in a small village of around 5000 people. I was into agriculture and started out by creating my own farm while in high school. I would sell my products at the local market as well as door to door. This experience developed in me an interest in business. To pursue this interest further and have a more global perspective, I went to France to attend business school.
 
-<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2021/08/Simon-Lalloz-Farm-1024x1024.jpg" alt=""><figcaption>Simon at his farm in New Caledonia</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2021/08/Simon-Lalloz-Farm-1024x1024.jpg" alt="Simon Lalloz kneeling beside a woman as they plant a young palm on his farm in New Caledonia"><figcaption>Simon at his farm in New Caledonia</figcaption></figure>
 
 During my studies, I had the opportunity to try out different industries as part of my internships. I first worked for Lacoste in New York which is where I discovered the world of digital marketing. I was running their social media accounts which had millions of followers already at that time. I was also involved in other projects such as organising the Miami Open (tennis) or the New York Fashion show.
 
@@ -52,7 +52,7 @@ They were sent to places like Bangkok, Shanghai, Seoul, and Singapore to meet po
 
 After these trips, they started looking for the ideal location for an office in Asia. They decided on Singapore because of the country’s developed tech ecosystem, its central location within the region and its renowned ease of doing business. They opened an office here in 2018 and started building out the team by recruiting for someone in Sales, another in Customer Success and finally me in Marketing.
 
-<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2021/08/AB-Tasty-APAC-Team-1024x910.jpg" alt=""><figcaption>The AB Tasty APAC team</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2021/08/AB-Tasty-APAC-Team-1024x910.jpg" alt="Six members of the AB Tasty APAC team standing in front of a green plant wall"><figcaption>The AB Tasty APAC team</figcaption></figure>
 
 ## Approaching marketing in the APAC region
 
@@ -90,7 +90,7 @@ Finally, referrals and word-of-mouth are things that are very powerful in the re
 
 To convert prospects, I usually invite them for small physical events. I used to organise a lot of VIP lunches and dinners (before COVID) all around the region. For dinners, they tend to be in a very simple format where I invite around ten people including a few clients. The idea is to have natural conversations where clients of ours are able to answer the questions that prospects might have. Lunches tend to be with bigger groups of around 25 people and will include sessions such as panel discussions.
 
-<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2021/08/AB-Tasty-APAC-event-1024x768.jpg" alt=""><figcaption>One of the events organised by AB Tasty</figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2021/08/AB-Tasty-APAC-event-1024x768.jpg" alt="Guests at round lunch tables watching a four-person panel on stage at an AB Tasty event"><figcaption>One of the events organised by AB Tasty</figcaption></figure>
 
 Attribution is a challenge when it comes to these events. I might organise an event today but only get the return on investment 6-8 months later or even on a longer timeframe. The sales process tends to be quite long in our industry.
 

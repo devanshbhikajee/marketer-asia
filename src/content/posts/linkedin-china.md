@@ -10,9 +10,9 @@ imageAlt: "LinkedIn China - Marketer Asia"
 imageWidth: 1200
 imageHeight: 630
 seoTitle: "The Complicated Expansion of LinkedIn Into China"
-description: "LinkedIn officially launched in China into 2014 after successful expansions in other international markets. They gave autonomy to the local team, found the right local partners and localised their product and promotions. Yet, that wasn't enough to win in a unique and competitive market such as China."
+description: "LinkedIn launched in China in 2014 with a local team, local partners and a localised product. This case study looks at why that still wasn't enough to win."
 ogTitle: "The Complicated Expansion of LinkedIn Into China"
-ogDescription: "LinkedIn officially launched in China into 2014 after successful expansions in other international markets. They gave autonomy to the local team, found the right local partners and localised their product and promotions. Yet, that wasn't enough to win in a unique and competitive market such as China."
+ogDescription: "LinkedIn launched in China in 2014 with a local team, local partners and a localised product. This case study looks at why that still wasn't enough to win."
 ogImage: "/wp-content/uploads/2021/08/LinkedIn-China-Social-Thumbnail.png"
 readingTime: "8 minutes"
 ---
@@ -23,7 +23,7 @@ In 2014, LinkedIn decided to expand to China which is home to around 140 million
 
 Derek Shen, hired to be the head of LinkedIn China, would report directly to the company CEO Jeff Weiner who was based in California. The team in China did their own development to localise the product beyond just translation. This level of autonomy and localisation was an exception at LinkedIn.
 
-<figure class="wp-block-image size-large is-resized"><img src="/wp-content/uploads/2021/08/derek-shen-linkedin-1024x575.jpeg" alt=""><figcaption>Derek Shen – LinkedIn’s former head of China</figcaption></figure>
+<figure class="wp-block-image size-large is-resized"><img src="/wp-content/uploads/2021/08/derek-shen-linkedin-1024x575.jpeg" alt="Derek Shen, LinkedIn's former head of China, standing in front of a large blue LinkedIn logo"><figcaption>Derek Shen – LinkedIn’s former head of China</figcaption></figure>
 
 Even before officially launching in China, LinkedIn already had 4 million users there. They were mostly English-speaking professionals who had studied or worked abroad previously. It was the best platform for them to plug into the world.
 
@@ -37,7 +37,7 @@ The team in China started running physical ads in the subway in cities like Beij
 
 The team also organised hundreds of meet-ups where Chinese professionals could meet with global business personalities such as Reid Hoffman, Kai-Fu Lee and Peter Thiel.
 
-<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2021/08/hoffman-thiel-CEIBS-1024x768.jpeg" alt=""><figcaption>Hoffman and Thiel at CEIBS in Shanghai | <a href="https://www.techinasia.com/thiel-hoffman-china-talk" target="_blank" rel="noopener">Source</a></figcaption></figure>
+<figure class="wp-block-image size-large"><img src="/wp-content/uploads/2021/08/hoffman-thiel-CEIBS-1024x768.jpeg" alt="Reid Hoffman and Peter Thiel on stage at a LinkedIn Influencers and CEIBS Master Class event in Shanghai"><figcaption>Hoffman and Thiel at CEIBS in Shanghai | <a href="https://www.techinasia.com/thiel-hoffman-china-talk" target="_blank" rel="noopener">Source</a></figcaption></figure>
 
 LinkedIn engaged in celebrity endorsements. The professional network was endorsed by local celebrities such as the olympic gymnast Ning li and English teacher turned investor Xiaoping Xu.
 
@@ -51,7 +51,7 @@ But none of these activities provided greater returns than the partnerships that
 
 A key partnership for LinkedIn was the deal it struck with the super app WeChat in its early days. It consisted of linking WeChat to LinkedIn accounts. WeChat was not an ideal partner because its users had limited (or even fictional) information on their profiles. But the growth of the app, which eventually became China’s biggest social media app (with over a billion users), helped generate significant awareness for LinkedIn in China.
 
-<figure class="wp-block-image size-full"><img src="/wp-content/uploads/2021/08/linkedin-wechat-integration.png" alt=""><figcaption>The LinkedIn and WeChat integration</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/wp-content/uploads/2021/08/linkedin-wechat-integration.png" alt="WeChat screens showing the Add Contacts menu with an option to add LinkedIn contacts"><figcaption>The LinkedIn and WeChat integration</figcaption></figure>
 
 Another partnership that LinkedIn pursued was with Sesame Credit – a credit-scoring system developed by an affiliate of Alibaba. Users were incentivised for linking their LinkedIn profiles by being offered higher credit scores which provided perks such as easier access to loans. A win-win situation for all parties. This partnership proved to be fruitful for LinkedIn.
 
@@ -87,7 +87,7 @@ The meet-ups were also becoming less effective. People were attending because of
 
 In 2015, LinkedIn China made a bold decision. The team launched a separate professional networking app for the Chinese market exclusively named Chitu.
 
-<figure class="wp-block-image size-full"><img src="/wp-content/uploads/2021/08/linkedin-chitu-app.jpeg" alt=""><figcaption>The Chitu app by LinkedIn</figcaption></figure>
+<figure class="wp-block-image size-full"><img src="/wp-content/uploads/2021/08/linkedin-chitu-app.jpeg" alt="Four phone screens from LinkedIn's Chinese professional networking app Chitu"><figcaption>The Chitu app by LinkedIn</figcaption></figure>
 
 It was different from LinkedIn which was born in the PC era and was based around email. Chitu was mobile-first. It was targeted at non-English-speaking users while LinkedIn would remain the ‘high-end’ brand targeting users with overseas experience.
 

@@ -10,9 +10,9 @@ imageAlt: "Sima Saadat - Developing Tech Talent in Asia-Pacific"
 imageWidth: 1200
 imageHeight: 630
 seoTitle: "Developing Tech Talent in Asia-Pacific"
-description: "Sima Saadat is the Head of Marketing, APAC at General Assembly - a pioneer in education and career transformation, specialising in today’s most in-demand skills. In this interview, we discuss how her team works together to create awareness for General Assembly’s courses, how localisation helps make their content more relatable and the current landscape of tech talent in Asia-Pacific."
+description: "Sima Saadat, Head of Marketing APAC at General Assembly, on building awareness for its courses, localising content and the region's tech talent landscape."
 ogTitle: "Developing Tech Talent in Asia-Pacific"
-ogDescription: "Sima Saadat is the Head of Marketing, APAC at General Assembly - a pioneer in education and career transformation, specialising in today’s most in-demand skills. In this interview, we discuss how her team works together to create awareness for General Assembly’s courses, how localisation helps make their content more relatable and the current landscape of tech talent in Asia-Pacific."
+ogDescription: "Sima Saadat, Head of Marketing APAC at General Assembly, on building awareness for its courses, localising content and the region's tech talent landscape."
 ogImage: "/wp-content/uploads/2022/02/Sima-Saadat-Marketer-Asia-Th.png"
 readingTime: "7 minutes"
 toc: [{"id":"The_career_path_that_led_to_her_role_at_General_Assembly","label":"The career path that led to her role at General Assembly"},{"id":"The_structure_and_responsibilities_of_General_Assemblys_APAC_marketing_team","label":"The structure and responsibilities of General Assembly’s APAC marketing team"},{"id":"General_Assemblys_approach_to_marketing_their_courses","label":"General Assembly’s approach to marketing their courses"},{"id":"How_General_Assembly_localises_their_content_for_the_APAC_region","label":"How General Assembly localises their content for the APAC region"},{"id":"The_high_demand_for_tech_talent_in_APAC","label":"The high demand for tech talent in APAC"}]

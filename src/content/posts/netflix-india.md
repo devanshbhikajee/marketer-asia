@@ -6,13 +6,13 @@ excerpt: "The streaming platform Netflix entered the Indian market in 2016 with 
 category: "case-studies"
 tags: ["india","tech"]
 image: "/wp-content/uploads/2021/12/How-Netflix-Plans-to-Grow-in-India-By-Becoming-More-Local.png"
-imageAlt: ""
+imageAlt: "Netflix India executives posing with a giant Netflix N and a film clapperboard, alongside characters from Netflix Indian originals"
 imageWidth: 1200
 imageHeight: 630
 seoTitle: "Netflix’s Simple But Effective Marketing Strategy in India"
-description: "This case study dives into the strategy of localisation Netflix adopted in order to grow in India, from the content they produce to the way they market it to the local population."
+description: "How Netflix localised its content, pricing and marketing to grow in India, from original Indian shows and dubbing to free series on YouTube."
 ogTitle: "Netflix’s Simple But Effective Marketing Strategy in India"
-ogDescription: "This case study dives into the strategy of localisation Netflix adopted in order to grow in India, from the content they produce to the way they market it to the local population."
+ogDescription: "How Netflix localised its content, pricing and marketing to grow in India, from original Indian shows and dubbing to free series on YouTube."
 ogImage: "/wp-content/uploads/2021/12/How-Netflix-Plans-to-Grow-in-India-By-Becoming-More-Local.png"
 readingTime: "5 minutes"
 ---
@@ -25,7 +25,7 @@ Netflix has invested ₹3,000 crore (~ $400 million) to develop original content
 
 Some of the ‘hits’ among their original content include Sacred Games, Delhi Crime, Love Per Square Foot and Dhamaka.
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zls3VkAEeQNS.jpg" alt=""></figure><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zlv9VQAkynvS.jpg" alt=""></figure><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zly0VIAYiR8I.jpg" alt=""></figure><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zl2rVQAgXaI3.jpg" alt=""></figure></figure>
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zls3VkAEeQNS.jpg" alt="Poster for the Netflix original series Sacred Games"></figure><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zlv9VQAkynvS.jpg" alt="Poster for the Netflix original series Delhi Crime"></figure><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zly0VIAYiR8I.jpg" alt="Poster for the Netflix original film Love per Square Foot"></figure><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zl2rVQAgXaI3.jpg" alt="Poster for the Netflix original film Dhamaka"></figure></figure>
 
 It’s unlikely that these stories would have been told without Netflix. Traditional production houses in Bollywood tend to stick to tried-and-tested plots to maximise their chances of succeeding at the box-office.
 
@@ -39,7 +39,7 @@ To succeed in India, new entrants have to localise their offering beyond basic t
 
 A major difference in Netflix’s offering for the Indian market is their pricing. Here’s how the pricing in India (left) compares to the pricing in the US (right):
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zy1jUUAI3Avb.jpg" alt=""></figure><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zy49VkAQyDXK.jpg" alt=""></figure></figure>
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zy1jUUAI3Avb.jpg" alt="Netflix India plans and pricing: Mobile 199, Basic 499, Standard 649 and Premium 799 rupees a month"></figure><figure class="wp-block-image size-large"><img src="/images/twitter/FF7zy49VkAQyDXK.jpg" alt="Netflix US plans and pricing: Basic $8.99, Standard $13.99 and Premium $17.99 a month"></figure></figure>
 
 In India, Netflix has a mobile plan because that’s how an important portion of the population consumes video content.
 
@@ -47,7 +47,7 @@ Other than the addition of the mobile plan, prices overall are much cheaper in I
 
 Netflix also localises its product by adding subtitles. While they’ve invested a significant amount in developing and licensing local content, dubbing foreign content to make them accessible has also been key.
 
-<figure class="wp-block-image"><img src="/images/twitter/FF7z5hNVcAUADML.jpg" alt=""><figcaption>Subtitles available in India for the TV show Money Heist</figcaption></figure>
+<figure class="wp-block-image"><img src="/images/twitter/FF7z5hNVcAUADML.jpg" alt="Money Heist on Netflix with audio options in Telugu, Tamil and Hindi alongside English subtitles"><figcaption>Subtitles available in India for the TV show Money Heist</figcaption></figure>
 
 <blockquote class="wp-block-quote"><p>People are loving the dubbed content — they love watching the best content and franchises from across the world in the language of their choice. So, we are looking at more and more of our offerings actually being dubbed in Hindi and other local languages like Tamil, Telugu and Malayalam. Just as we are investing in regional content — licensed and original regional content — we are also dubbing in these languages more and more.</p><cite>Monika Shergill, Vice-President, Content, Netflix India</cite></blockquote>
 
@@ -65,11 +65,11 @@ Netflix India knows how to connect with their audience through marketing. Their 
 
 They released a whole series on YouTube called [Aryan and Meera](https://www.youtube.com/playlist?list=PLkF7RYTIPWdcu_6g2XwsdT889Dbgm0YgR). It’s freely accessible on their channel but is not accessible on Netflix. Why would they do that? They get a portion of the 225 million YouTube users in India to experience Netflix content for free.
 
-![](/images/twitter/FF70BtfUUAE-DpD.jpg)
+![Thumbnail for episode one of Aryan & Meera, only on the Netflix India YouTube channel](/images/twitter/FF70BtfUUAE-DpD.jpg)
 
 Netflix India’s most viewed video on Youtube is the music video [Bachke Rehna](https://www.youtube.com/watch?v=ILc1UQ1EV0M) featuring a unique collaboration of artists. It was created for the movie ‘Red Notice’ with Hollywood superstars Dwayne Johnson, Gal Gadot and Ryan Reynolds, though the song is not actually part of the movie. It was released purely for promotional purposes to generate hype.
 
-![](/images/twitter/FF70F9MVkAM2E02.jpg)
+![Thumbnail for the Bachke Rehna music video made for the Netflix film Red Notice](/images/twitter/FF70F9MVkAM2E02.jpg)
 
 Netflix also nails it when it comes to other forms of marketing such as TV advertising, influencer marketing & YouTube advertising. They demonstrated their savviness when [promoting their series ‘Kota Factory’](https://www.businessinsider.in/advertising/brands/article/case-study-how-netflix-india-created-buzz-around-kota-factorys-season-2-launch-by-leveraging-jeetu-bhaiyas-fanbase/articleshow/87137677.cms) depicting the life of IIT aspirants.
 
@@ -77,17 +77,17 @@ Netflix also nails it when it comes to other forms of marketing such as TV adver
 
 Netflix is known for their culture and their capacity to hire the best talents. It has been written about in books such as [No Rules Rule](https://www.goodreads.com/en/book/show/49099937-no-rules-rules) and [Powerful](https://www.goodreads.com/en/book/show/36417234-powerful).
 
-<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><figure class="wp-block-image size-large"><img src="/images/twitter/FF70K2qVkAARFfS.jpg" alt=""></figure><figure class="wp-block-image size-large"><img src="/images/twitter/FF70K3bVEAYY9ln.jpg" alt=""></figure></figure>
+<figure class="wp-block-gallery has-nested-images columns-default is-cropped"><figure class="wp-block-image size-large"><img src="/images/twitter/FF70K2qVkAARFfS.jpg" alt="Cover of No Rules Rules: Netflix and the Culture of Reinvention by Reed Hastings and Erin Meyer"></figure><figure class="wp-block-image size-large"><img src="/images/twitter/FF70K3bVEAYY9ln.jpg" alt="Cover of Powerful: Building a Culture of Freedom and Responsibility by Patty McCord"></figure></figure>
 
 It’s not different with their team in India. Also, it does not apply to just tech talent, but also their team of seasoned executives. They come with years of experience in the TV industry and extensive networks. They worked at companies such as Zee, Disney, Balajis Entertainment, Star and Sony.
 
-![](/images/twitter/FF70PrfVcAIiA95.jpg)
+![Netflix India executives posing with a giant Netflix N and a film clapperboard](/images/twitter/FF70PrfVcAIiA95.jpg)
 
 ## A ‘fortunate’ timing
 
 While Netflix has been very deliberate in their growth, timing also played a big factor. They entered the market in 2016 which is the year India’s richest man Mukesh Ambani introduced cheap data plans across the country with Jio.
 
-![](/images/twitter/FF70TSKVQAUEk-I.jpg)
+![Mukesh Ambani speaking at a Jio podium under the words The Digital Revolution](/images/twitter/FF70TSKVQAUEk-I.jpg)
 
 In a country where data used to be very expensive, hundreds of millions were now connected to the internet for the first time. It represented a massive opportunity for internet companies such as Netflix in the country.
 
